@@ -5,20 +5,24 @@
 
 # jpa-extras:
 
+Useful library to lower the development effort and let the team focus more on business code.
+
 Can be used if you used this [parent-pom](https://github.com/muhamed-hassan/parent-pom-starters/blob/master/backend-component-parent-pom.xml) as a starter from your project.
 
 ### Example:
 
-You can extend this class [BaseRepository]() for any repository-class beside adding the required entity-type per repository using this form `BaseRepository<DbEntityName>`.
+You can extend this class **BaseRepository** for any repository-class beside adding the required entity-type per repository using this form `BaseRepository<DbEntityName>`.
 
 ***
 
 # web-validators:
 
+A library for validating the inputs made via the incoming HTTP request of a RESTful web service.
+
 Can be used if you used this [parent-pom](https://github.com/muhamed-hassan/parent-pom-starters/blob/master/web-interface-component-parent-pom.xml) as a starter from your project.
 
 ### Example:
 
-First of all, you have to build this [SQL script]() that constructs the settings of validators for your web-models.
+First of all, you have to build this [SQL script](https://github.com/muhamed-hassan/backend-libraries/wiki/sample%E2%80%90web%E2%80%90validators%E2%80%90settings%E2%80%90sql%E2%80%90script) that constructs the settings of validators for your web-models.
 
-Later, you can extend this class `WebValidator` when a build a new validator for your web-models.
+Later, you can extend this class **WebValidator** when a build a new validator for your web-models.
