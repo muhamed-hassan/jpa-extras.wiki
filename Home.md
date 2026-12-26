@@ -5,7 +5,7 @@
 
 # containers-of-paginated-data:
 
-Useful library that works with large data sets using pagination technique.
+A library that works with large data sets using pagination technique.
 
 ### Installation instructions:
 
@@ -15,7 +15,7 @@ TODO (pom + spring configurations if any)
 
 # jpa-extras:
 
-Useful library to lower the development effort and let the team focus more on business code.
+A library to lower the development effort and let the team focus more on business code.
 
 Can be used if you used this [parent-pom](https://github.com/muhamed-hassan/parent-pom-starters/blob/master/backend-component-parent-pom.xml) as a starter from your project.
 
@@ -39,7 +39,21 @@ Can be used if you used this [parent-pom](https://github.com/muhamed-hassan/pare
 
 First of all, you have to build this [SQL script](https://github.com/muhamed-hassan/backend-libraries/wiki/sample%E2%80%90web%E2%80%90validators%E2%80%90settings%E2%80%90sql%E2%80%90script) that constructs the settings of validators for your web-models.
 
-Later, you can extend this class **WebValidator** when a build a new validator for your web-models.
+Later, you can extend this class **WebValidator** on building a new validator for your web-models.
+
+### Installation instructions:
+
+TODO (pom + spring configurations if any)
+
+***
+
+# web-transformers:
+
+A library for transforming web-models into db-entities and vice versa.
+
+### Example:
+
+You can extend this class **WebTransformer** on building a new transformer.
 
 ### Installation instructions:
 
