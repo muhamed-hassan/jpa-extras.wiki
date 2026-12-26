@@ -9,7 +9,7 @@ A library that works with large data sets using pagination technique.
 
 ### Installation instructions:
 
-TODO (pom + spring configurations if any)
+* use the children parent-poms of backend-component-parent-pom as a parent-pom based in your use case.
 
 ***
 
@@ -25,7 +25,9 @@ You can extend this class **BaseRepository** for any repository-class beside add
 
 ### Installation instructions:
 
-TODO (pom + spring configurations if any)
+* use the children parent-poms of backend-component-parent-pom as a parent-pom based in your use case.
+
+* create a configuration java class to load the external configuration file as `@PropertySource("classpath:jpa-extras.properties")`.
 
 ***
 
@@ -43,7 +45,14 @@ Later, you can extend this class **WebValidator** on building a new validator fo
 
 ### Installation instructions:
 
-TODO (pom + spring configurations if any)
+* create this file `spring.factories` under this directory **src\main\resources\META-INF**.
+  - add this entry to it `org.springframework.boot.autoconfigure.EnableAutoConfiguration=lib.infrastructure.configurations.web_validators.ValidatorsLoader`.
+
+* use the children parent-poms of web-interface-component-parent-pom as a parent-pom based in your use case.
+
+* configure those annotations:
+  - `@ComponentScan` to scan base packages of `app` and `lib`
+  - `@EntityScan` to scan base packages of `app.persistence.entities` and `lib.persistence.entities.web_validators`
 
 ***
 
@@ -57,4 +66,9 @@ You can extend this class **WebTransformer** on building a new transformer.
 
 ### Installation instructions:
 
-TODO (pom + spring configurations if any)
+* create this file `spring.factories` under this directory **src\main\resources\META-INF**.
+  - add this entry to it `org.springframework.boot.autoconfigure.EnableAutoConfiguration=lib.infrastructure.configurations.DateFormatSettings`.
+
+* use the children parent-poms of web-interface-component-parent-pom as a parent-pom based in your use case.
+
+* create a configuration java class to load the external configuration file as `@PropertySource("classpath:web-transformers.properties")`.
