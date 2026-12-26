@@ -7,6 +7,10 @@
 
 Useful library that works with large data sets using pagination technique.
 
+### Installation instructions:
+
+TODO (pom + spring configurations if any)
+
 ***
 
 # jpa-extras:
@@ -18,6 +22,10 @@ Can be used if you used this [parent-pom](https://github.com/muhamed-hassan/pare
 ### Example:
 
 You can extend this class **BaseRepository** for any repository-class beside adding the required entity-type per repository using this form `BaseRepository<DbEntityName>`.
+
+### Installation instructions:
+
+TODO (pom + spring configurations if any)
 
 ***
 
@@ -32,3 +40,7 @@ Can be used if you used this [parent-pom](https://github.com/muhamed-hassan/pare
 First of all, you have to build this [SQL script](https://github.com/muhamed-hassan/backend-libraries/wiki/sample%E2%80%90web%E2%80%90validators%E2%80%90settings%E2%80%90sql%E2%80%90script) that constructs the settings of validators for your web-models.
 
 Later, you can extend this class **WebValidator** when a build a new validator for your web-models.
+
+### Installation instructions:
+
+TODO (pom + spring configurations if any)
