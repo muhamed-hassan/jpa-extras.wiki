@@ -3,6 +3,12 @@
 ***
 ***
 
+# containers-of-paginated-data:
+
+Useful library that works with large data sets using pagination technique.
+
+***
+
 # jpa-extras:
 
 Useful library to lower the development effort and let the team focus more on business code.
